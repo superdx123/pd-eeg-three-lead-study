@@ -1,0 +1,1452 @@
+{
+  "figures": {
+    "s_paired_differences": {
+      "records": [
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "EEGConformer",
+          "point": 0.04166666666666663,
+          "ci95": [
+            -0.03749999999999998,
+            0.12916666666666665
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "EEGNeX",
+          "point": 0.09166666666666667,
+          "ci95": [
+            -0.02083333333333337,
+            0.22916666666666674
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "ATCNet",
+          "point": 0.1416666666666666,
+          "ci95": [
+            0.033333333333333326,
+            0.2875
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "FBCNet",
+          "point": 0.1333333333333333,
+          "ci95": [
+            -0.01666666666666672,
+            0.3041666666666666
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "EEGNet",
+          "point": 0.19999999999999996,
+          "ci95": [
+            0.03739583333333332,
+            0.39583333333333326
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "4L-CNN",
+          "point": 0.1791666666666667,
+          "ci95": [
+            0.004166666666666652,
+            0.3834374999999995
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "Lee-CRNN",
+          "point": 0.17083333333333328,
+          "ci95": [
+            -0.01666666666666661,
+            0.36250000000000004
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "PSD-AE-RBFNN",
+          "point": 0.26249999999999996,
+          "ci95": [
+            0.06666666666666665,
+            0.47093749999999945
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "RBF-SVM",
+          "point": 0.35833333333333334,
+          "ci95": [
+            0.17489583333333328,
+            0.5625
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "TDCNet†",
+          "point": 0.17500000000000004,
+          "ci95": [
+            0.050000000000000044,
+            0.31666666666666665
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "Spectral LR",
+          "point": 0.3458333333333333,
+          "ci95": [
+            0.13750000000000007,
+            0.5708333333333333
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "EEGConformer",
+          "point": -0.03359999999999996,
+          "ci95": [
+            -0.11364000000000003,
+            0.03523999999999979
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "EEGNeX",
+          "point": 0.02400000000000002,
+          "ci95": [
+            -0.04799999999999993,
+            0.09759999999999991
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "ATCNet",
+          "point": 0.006399999999999961,
+          "ci95": [
+            -0.06724000000000004,
+            0.07520000000000004
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "FBCNet",
+          "point": -0.0464,
+          "ci95": [
+            -0.15359999999999996,
+            0.06083999999999986
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "EEGNet",
+          "point": 0.07520000000000004,
+          "ci95": [
+            -0.011199999999999988,
+            0.15840000000000004
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "4L-CNN",
+          "point": 0.01759999999999995,
+          "ci95": [
+            -0.11523999999999997,
+            0.15039999999999992
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "Lee-CRNN",
+          "point": 0.07999999999999996,
+          "ci95": [
+            -0.03839999999999999,
+            0.20639999999999992
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "PSD-AE-RBFNN",
+          "point": 0.13759999999999994,
+          "ci95": [
+            0.02399999999999991,
+            0.24479999999999996
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "RBF-SVM",
+          "point": 0.13280000000000003,
+          "ci95": [
+            0.008000000000000007,
+            0.26880000000000004
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "TDCNet†",
+          "point": 0.0031999999999999806,
+          "ci95": [
+            -0.09760000000000002,
+            0.09919999999999995
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "Spectral LR",
+          "point": 0.08320000000000005,
+          "ci95": [
+            -0.05280000000000007,
+            0.21443999999999971
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "EEGConformer",
+          "point": -0.006249999999999978,
+          "ci95": [
+            -0.1395833333333334,
+            0.125
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "EEGNeX",
+          "point": 0.09583333333333344,
+          "ci95": [
+            0,
+            0.19588541666666645
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "ATCNet",
+          "point": 0.12291666666666667,
+          "ci95": [
+            -0.004218750000000088,
+            0.25
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "FBCNet",
+          "point": 0.03125,
+          "ci95": [
+            -0.1312500000000001,
+            0.19843749999999724
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "EEGNet",
+          "point": 0.1312500000000001,
+          "ci95": [
+            0,
+            0.29166666666666674
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "4L-CNN",
+          "point": 0.12916666666666665,
+          "ci95": [
+            -0.09999999999999992,
+            0.33338541666666643
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "Lee-CRNN",
+          "point": 0.1625000000000001,
+          "ci95": [
+            -0.027135416666666676,
+            0.35625000000000007
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "PSD-AE-RBFNN",
+          "point": 0.10000000000000009,
+          "ci95": [
+            -0.06041666666666656,
+            0.26249999999999996
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "RBF-SVM",
+          "point": 0.28958333333333336,
+          "ci95": [
+            0.09786458333333327,
+            0.4833333333333334
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "TDCNet†",
+          "point": 0.03125,
+          "ci95": [
+            -0.06874999999999998,
+            0.15833333333333333
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "Spectral LR",
+          "point": 0.2520833333333334,
+          "ci95": [
+            0.09161458333333324,
+            0.4437499999999999
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "EEGConformer",
+          "point": 0.039999999999999925,
+          "ci95": [
+            -0.06000000000000005,
+            0.14
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "EEGNeX",
+          "point": 0.039999999999999925,
+          "ci95": [
+            -0.040000000000000036,
+            0.12
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "ATCNet",
+          "point": 0.05999999999999994,
+          "ci95": [
+            -0.05999999999999994,
+            0.17999999999999994
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "FBCNet",
+          "point": -0.020000000000000018,
+          "ci95": [
+            -0.14,
+            0.09999999999999998
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "EEGNet",
+          "point": 0.020000000000000018,
+          "ci95": [
+            -0.09999999999999998,
+            0.14
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "4L-CNN",
+          "point": 0.07999999999999985,
+          "ci95": [
+            -0.040000000000000036,
+            0.20000000000000007
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "Lee-CRNN",
+          "point": 0.039999999999999925,
+          "ci95": [
+            -0.07999999999999996,
+            0.14000000000000012
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "PSD-AE-RBFNN",
+          "point": 0.09999999999999987,
+          "ci95": [
+            -0.040000000000000036,
+            0.24
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "RBF-SVM",
+          "point": 0.1399999999999999,
+          "ci95": [
+            0,
+            0.28
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "TDCNet†",
+          "point": 0.07999999999999985,
+          "ci95": [
+            -0.020000000000000018,
+            0.19999999999999996
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "Spectral LR",
+          "point": 0.07999999999999985,
+          "ci95": [
+            -0.06000000000000005,
+            0.22049999999999736
+          ]
+        }
+      ]
+    },
+    "s_absolute_intervals": {
+      "records": [
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "BE-MSNet",
+          "point": 0.8458333333333333,
+          "ci95": [
+            0.6791666666666667,
+            0.9708333333333333
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "EEGConformer",
+          "point": 0.8041666666666667,
+          "ci95": [
+            0.6333333333333333,
+            0.9416666666666667
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "EEGNeX",
+          "point": 0.7541666666666667,
+          "ci95": [
+            0.575,
+            0.9
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "ATCNet",
+          "point": 0.7041666666666667,
+          "ci95": [
+            0.5123958333333333,
+            0.8709374999999995
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "FBCNet",
+          "point": 0.7125,
+          "ci95": [
+            0.5166666666666667,
+            0.8791666666666667
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "EEGNet",
+          "point": 0.6458333333333334,
+          "ci95": [
+            0.43322916666666667,
+            0.825
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "4L-CNN",
+          "point": 0.6666666666666666,
+          "ci95": [
+            0.46239583333333334,
+            0.8458333333333333
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "Lee-CRNN",
+          "point": 0.675,
+          "ci95": [
+            0.4665625,
+            0.85
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "PSD-AE-RBFNN",
+          "point": 0.5833333333333334,
+          "ci95": [
+            0.36666666666666664,
+            0.7791666666666667
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "RBF-SVM",
+          "point": 0.4875,
+          "ci95": [
+            0.2708333333333333,
+            0.6916666666666667
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "TDCNet†",
+          "point": 0.6708333333333333,
+          "ci95": [
+            0.4625,
+            0.8625
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "Spectral LR",
+          "point": 0.5,
+          "ci95": [
+            0.275,
+            0.7041666666666667
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "BE-MSNet",
+          "point": 0.7248,
+          "ci95": [
+            0.5808,
+            0.8656399999999999
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "EEGConformer",
+          "point": 0.7584,
+          "ci95": [
+            0.6208,
+            0.8848
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "EEGNeX",
+          "point": 0.7008,
+          "ci95": [
+            0.5535599999999999,
+            0.8416
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "ATCNet",
+          "point": 0.7184,
+          "ci95": [
+            0.576,
+            0.8544399999999999
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "FBCNet",
+          "point": 0.7712,
+          "ci95": [
+            0.6304,
+            0.8896
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "EEGNet",
+          "point": 0.6496,
+          "ci95": [
+            0.4976,
+            0.8128
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "4L-CNN",
+          "point": 0.7072,
+          "ci95": [
+            0.5536,
+            0.8448
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "Lee-CRNN",
+          "point": 0.6448,
+          "ci95": [
+            0.48476,
+            0.792
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "PSD-AE-RBFNN",
+          "point": 0.5872,
+          "ci95": [
+            0.42716000000000004,
+            0.7504
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "RBF-SVM",
+          "point": 0.592,
+          "ci95": [
+            0.43036,
+            0.7520399999999998
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "TDCNet†",
+          "point": 0.7216,
+          "ci95": [
+            0.5727599999999999,
+            0.8592
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "Spectral LR",
+          "point": 0.6416,
+          "ci95": [
+            0.48,
+            0.7904399999999998
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "BE-MSNet",
+          "point": 0.7416666666666667,
+          "ci95": [
+            0.5811979166666668,
+            0.8729166666666667
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "EEGConformer",
+          "point": 0.7479166666666667,
+          "ci95": [
+            0.61875,
+            0.875
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "EEGNeX",
+          "point": 0.6458333333333333,
+          "ci95": [
+            0.48125,
+            0.8063020833333331
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "ATCNet",
+          "point": 0.61875,
+          "ci95": [
+            0.4583333333333333,
+            0.7791666666666667
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "FBCNet",
+          "point": 0.7104166666666667,
+          "ci95": [
+            0.5479166666666666,
+            0.8666666666666667
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "EEGNet",
+          "point": 0.6104166666666666,
+          "ci95": [
+            0.44375,
+            0.7708333333333333
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "4L-CNN",
+          "point": 0.6125,
+          "ci95": [
+            0.44791666666666663,
+            0.7770833333333333
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "Lee-CRNN",
+          "point": 0.5791666666666666,
+          "ci95": [
+            0.38958333333333334,
+            0.7416666666666667
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "PSD-AE-RBFNN",
+          "point": 0.6416666666666666,
+          "ci95": [
+            0.4770833333333333,
+            0.8041666666666667
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "RBF-SVM",
+          "point": 0.45208333333333334,
+          "ci95": [
+            0.2603645833333333,
+            0.6166666666666667
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "TDCNet†",
+          "point": 0.7104166666666667,
+          "ci95": [
+            0.5479166666666666,
+            0.86875
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "Spectral LR",
+          "point": 0.4895833333333333,
+          "ci95": [
+            0.32291666666666663,
+            0.65
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "BE-MSNet",
+          "point": 0.7,
+          "ci95": [
+            0.58,
+            0.8200000000000001
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "EEGConformer",
+          "point": 0.66,
+          "ci95": [
+            0.54,
+            0.78
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "EEGNeX",
+          "point": 0.66,
+          "ci95": [
+            0.52,
+            0.78
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "ATCNet",
+          "point": 0.64,
+          "ci95": [
+            0.5,
+            0.76
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "FBCNet",
+          "point": 0.72,
+          "ci95": [
+            0.6,
+            0.8400000000000001
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "EEGNet",
+          "point": 0.6799999999999999,
+          "ci95": [
+            0.56,
+            0.8
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "4L-CNN",
+          "point": 0.6200000000000001,
+          "ci95": [
+            0.48,
+            0.76
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "Lee-CRNN",
+          "point": 0.66,
+          "ci95": [
+            0.54,
+            0.78
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "PSD-AE-RBFNN",
+          "point": 0.6000000000000001,
+          "ci95": [
+            0.46,
+            0.74
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "RBF-SVM",
+          "point": 0.56,
+          "ci95": [
+            0.43950000000000006,
+            0.7
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "TDCNet†",
+          "point": 0.6200000000000001,
+          "ci95": [
+            0.48000000000000004,
+            0.76
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "Spectral LR",
+          "point": 0.6200000000000001,
+          "ci95": [
+            0.5,
+            0.74
+          ]
+        }
+      ]
+    },
+    "w_both": {
+      "records": [
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "BE-MSNet",
+          "point": 0.9913333333333334,
+          "ci95": [
+            0.9686624999999999,
+            1
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "EEGConformer",
+          "point": 0.9795,
+          "ci95": [
+            0.931325,
+            1
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "EEGNeX",
+          "point": 0.9843333333333334,
+          "ci95": [
+            0.9506583333333333,
+            1
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "ATCNet",
+          "point": 0.9778333333333333,
+          "ci95": [
+            0.9316541666666667,
+            0.9996666666666667
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "FBCNet",
+          "point": 0.9478333333333333,
+          "ci95": [
+            0.8511416666666666,
+            0.9983333333333333
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "EEGNet",
+          "point": 0.9623333333333332,
+          "ci95": [
+            0.8938333333333333,
+            0.999
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "4L-CNN",
+          "point": 0.9913333333333333,
+          "ci95": [
+            0.9676583333333334,
+            1
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "Lee-CRNN",
+          "point": 0.9556666666666667,
+          "ci95": [
+            0.8888291666666666,
+            0.9934999999999999
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "PSD-AE-RBFNN",
+          "point": 0.8933333333333333,
+          "ci95": [
+            0.7735000000000002,
+            0.9783333333333333
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "RBF-SVM",
+          "point": 0.95,
+          "ci95": [
+            0.8771666666666665,
+            0.9943333333333333
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "TDCNet†",
+          "point": 0.9966666666666666,
+          "ci95": [
+            0.9871666666666667,
+            1
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "auc",
+          "model": "Spectral LR",
+          "point": 0.7436666666666667,
+          "ci95": [
+            0.57565,
+            0.8811875
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "BE-MSNet",
+          "point": 0.926528,
+          "ci95": [
+            0.8612447999999999,
+            0.976448
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "EEGConformer",
+          "point": 0.886592,
+          "ci95": [
+            0.8035184000000001,
+            0.9553295999999999
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "EEGNeX",
+          "point": 0.9036800000000001,
+          "ci95": [
+            0.8267488000000001,
+            0.9643520000000001
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "ATCNet",
+          "point": 0.8952959999999999,
+          "ci95": [
+            0.8201391999999998,
+            0.9561727999999999
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "FBCNet",
+          "point": 0.92768,
+          "ci95": [
+            0.8681583999999998,
+            0.9724831999999999
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "EEGNet",
+          "point": 0.842304,
+          "ci95": [
+            0.7421968,
+            0.9301808000000001
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "4L-CNN",
+          "point": 0.9372799999999999,
+          "ci95": [
+            0.881144,
+            0.9785615999999999
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "Lee-CRNN",
+          "point": 0.837888,
+          "ci95": [
+            0.7342544,
+            0.9204047999999999
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "PSD-AE-RBFNN",
+          "point": 0.7961600000000001,
+          "ci95": [
+            0.684984,
+            0.8997183999999998
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "RBF-SVM",
+          "point": 0.8986879999999999,
+          "ci95": [
+            0.8460048,
+            0.9448336
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "TDCNet†",
+          "point": 0.9409919999999998,
+          "ci95": [
+            0.8915136000000001,
+            0.9799072000000001
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "auc",
+          "model": "Spectral LR",
+          "point": 0.7726720000000001,
+          "ci95": [
+            0.6571376,
+            0.8744992
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "BE-MSNet",
+          "point": 0.9378333333333333,
+          "ci95": [
+            0.8614895833333331,
+            0.9974166666666667
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "EEGConformer",
+          "point": 0.9296666666666666,
+          "ci95": [
+            0.8543333333333334,
+            0.98591875
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "EEGNeX",
+          "point": 0.9170000000000001,
+          "ci95": [
+            0.8414145833333334,
+            0.9781666666666666
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "ATCNet",
+          "point": 0.9122499999999999,
+          "ci95": [
+            0.8244770833333334,
+            0.9822499999999998
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "FBCNet",
+          "point": 0.8973333333333333,
+          "ci95": [
+            0.8189937500000001,
+            0.9583354166666666
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "EEGNet",
+          "point": 0.8924166666666666,
+          "ci95": [
+            0.8024166666666667,
+            0.9645041666666667
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "4L-CNN",
+          "point": 0.8635833333333334,
+          "ci95": [
+            0.8150812500000001,
+            0.9038354166666666
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "Lee-CRNN",
+          "point": 0.8301666666666666,
+          "ci95": [
+            0.72833125,
+            0.9189166666666666
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "PSD-AE-RBFNN",
+          "point": 0.8155,
+          "ci95": [
+            0.7048333333333333,
+            0.9150895833333333
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "RBF-SVM",
+          "point": 0.8799999999999999,
+          "ci95": [
+            0.7950791666666667,
+            0.9492541666666666
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "TDCNet†",
+          "point": 0.9541666666666667,
+          "ci95": [
+            0.9042270833333333,
+            0.9934166666666666
+          ]
+        },
+        {
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "model": "Spectral LR",
+          "point": 0.6560833333333335,
+          "ci95": [
+            0.5072375,
+            0.7921041666666667
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "BE-MSNet",
+          "point": 0.8488,
+          "ci95": [
+            0.7807799999999999,
+            0.9128
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "EEGConformer",
+          "point": 0.7784,
+          "ci95": [
+            0.6984,
+            0.8552
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "EEGNeX",
+          "point": 0.8112000000000001,
+          "ci95": [
+            0.7288,
+            0.8888199999999999
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "ATCNet",
+          "point": 0.78,
+          "ci95": [
+            0.69918,
+            0.8568199999999999
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "FBCNet",
+          "point": 0.8336000000000001,
+          "ci95": [
+            0.7655799999999998,
+            0.8959999999999999
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "EEGNet",
+          "point": 0.7567999999999999,
+          "ci95": [
+            0.65998,
+            0.85202
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "4L-CNN",
+          "point": 0.7944000000000002,
+          "ci95": [
+            0.7391800000000001,
+            0.8463999999999999
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "Lee-CRNN",
+          "point": 0.7208000000000001,
+          "ci95": [
+            0.624,
+            0.8176
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "PSD-AE-RBFNN",
+          "point": 0.7208,
+          "ci95": [
+            0.6272,
+            0.8152
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "RBF-SVM",
+          "point": 0.8152,
+          "ci95": [
+            0.7567999999999999,
+            0.8728199999999999
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "TDCNet†",
+          "point": 0.8584,
+          "ci95": [
+            0.7936000000000001,
+            0.9216
+          ]
+        },
+        {
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "model": "Spectral LR",
+          "point": 0.6872,
+          "ci95": [
+            0.59038,
+            0.7824399999999999
+          ]
+        }
+      ]
+    },
+    "within_recording_vs_subject_independent": {
+      "records": [
+        {
+          "model": "BE-MSNet",
+          "cohort": "778",
+          "metric": "auc",
+          "S": 0.8458333333333333,
+          "W": 0.9913333333333334,
+          "descriptive_W_minus_S": 0.14550000000000007
+        },
+        {
+          "model": "BE-MSNet",
+          "cohort": "490",
+          "metric": "auc",
+          "S": 0.7248,
+          "W": 0.926528,
+          "descriptive_W_minus_S": 0.20172800000000002
+        },
+        {
+          "model": "BE-MSNet",
+          "cohort": "778",
+          "metric": "balanced_accuracy",
+          "S": 0.7416666666666667,
+          "W": 0.9378333333333333,
+          "descriptive_W_minus_S": 0.1961666666666666
+        },
+        {
+          "model": "BE-MSNet",
+          "cohort": "490",
+          "metric": "balanced_accuracy",
+          "S": 0.7,
+          "W": 0.8488,
+          "descriptive_W_minus_S": 0.14880000000000004
+        }
+      ]
+    }
+  }
+}

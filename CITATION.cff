@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, cite the code version and the original datasets."
+title: "Three-lead Parkinson's disease EEG benchmark"
+type: software
+authors:
+  - family-names: Dong
+    given-names: Xiang
+repository-code: "https://github.com/superdx123/pd-eeg-three-lead-study"
+version: "1.0.0"
+license: MIT

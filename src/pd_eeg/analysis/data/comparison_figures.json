@@ -1,0 +1,228 @@
+{
+  "figures": {
+    "direct_transfer": {
+      "panels": [
+        {
+          "panel": "a",
+          "metric": "auc",
+          "direction": "778_to_490",
+          "records": [
+            {
+              "model": "BE-MSNet",
+              "point": 0.656,
+              "ci95": [
+                0.49276000000000003,
+                0.816
+              ]
+            },
+            {
+              "model": "ATCNet",
+              "point": 0.6096,
+              "ci95": [
+                0.4448,
+                0.7744399999999998
+              ]
+            },
+            {
+              "model": "Spectral LR",
+              "point": 0.7296,
+              "ci95": [
+                0.584,
+                0.8672
+              ]
+            }
+          ]
+        },
+        {
+          "panel": "b",
+          "metric": "auc",
+          "direction": "490_to_778",
+          "records": [
+            {
+              "model": "BE-MSNet",
+              "point": 0.6875,
+              "ci95": [
+                0.49156249999999996,
+                0.8666666666666667
+              ]
+            },
+            {
+              "model": "ATCNet",
+              "point": 0.5958333333333333,
+              "ci95": [
+                0.39166666666666666,
+                0.7959374999999994
+              ]
+            },
+            {
+              "model": "Spectral LR",
+              "point": 0.6541666666666667,
+              "ci95": [
+                0.43333333333333335,
+                0.8333333333333334
+              ]
+            }
+          ]
+        },
+        {
+          "panel": "c",
+          "metric": "balanced_accuracy",
+          "direction": "778_to_490",
+          "records": [
+            {
+              "model": "BE-MSNet",
+              "point": 0.62,
+              "ci95": [
+                0.5,
+                0.74
+              ]
+            },
+            {
+              "model": "ATCNet",
+              "point": 0.5,
+              "ci95": [
+                0.4,
+                0.6
+              ]
+            },
+            {
+              "model": "Spectral LR",
+              "point": 0.7,
+              "ci95": [
+                0.5800000000000001,
+                0.8200000000000001
+              ]
+            }
+          ]
+        },
+        {
+          "panel": "d",
+          "metric": "balanced_accuracy",
+          "direction": "490_to_778",
+          "records": [
+            {
+              "model": "BE-MSNet",
+              "point": 0.6416666666666666,
+              "ci95": [
+                0.475,
+                0.8041666666666667
+              ]
+            },
+            {
+              "model": "ATCNet",
+              "point": 0.58125,
+              "ci95": [
+                0.41666666666666663,
+                0.7458333333333333
+              ]
+            },
+            {
+              "model": "Spectral LR",
+              "point": 0.6770833333333333,
+              "ci95": [
+                0.5125,
+                0.8375
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "time_blocked_w": {
+      "panels": [
+        {
+          "panel": "a",
+          "metric": "auc",
+          "cohort": "ds002778",
+          "records": [
+            {
+              "model": "BE-MSNet",
+              "point": 0.9883333333333333,
+              "ci95": [
+                0.965,
+                1
+              ]
+            },
+            {
+              "model": "Harmonized LR",
+              "point": 0.7308333333333333,
+              "ci95": [
+                0.5658125,
+                0.8625208333333333
+              ]
+            }
+          ]
+        },
+        {
+          "panel": "b",
+          "metric": "auc",
+          "cohort": "ds003490",
+          "records": [
+            {
+              "model": "BE-MSNet",
+              "point": 0.9187200000000001,
+              "ci95": [
+                0.848,
+                0.97024
+              ]
+            },
+            {
+              "model": "Harmonized LR",
+              "point": 0.7596800000000001,
+              "ci95": [
+                0.6383440000000001,
+                0.8630479999999998
+              ]
+            }
+          ]
+        },
+        {
+          "panel": "c",
+          "metric": "bacc",
+          "cohort": "ds002778",
+          "records": [
+            {
+              "model": "BE-MSNet",
+              "point": 0.9220833333333334,
+              "ci95": [
+                0.8566666666666667,
+                0.98
+              ]
+            },
+            {
+              "model": "Harmonized LR",
+              "point": 0.6520833333333333,
+              "ci95": [
+                0.51875,
+                0.7763333333333329
+              ]
+            }
+          ]
+        },
+        {
+          "panel": "d",
+          "metric": "bacc",
+          "cohort": "ds003490",
+          "records": [
+            {
+              "model": "BE-MSNet",
+              "point": 0.8240000000000001,
+              "ci95": [
+                0.748,
+                0.892
+              ]
+            },
+            {
+              "model": "Harmonized LR",
+              "point": 0.6719999999999999,
+              "ci95": [
+                0.568,
+                0.7680999999999996
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
